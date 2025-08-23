@@ -7,7 +7,7 @@ Este repositório é um diário de bordo público da minha jornada de estudos pr
 Este projeto nasceu como uma forma de aplicar e modernizar os conceitos apresentados em nossa base literária, adaptando as ferramentas e práticas para o cenário tecnológico atual.
 
 ## Nosso Guia: A Base Literária
-<img width="700" height="1000" alt="capa do livro DevOps na prática: Entrega de software confiável e automatizada"" src="https://github.com/user-attachments/assets/a94cdc81-4d18-48f3-bd58-05e2229b9f7f" />
+<img width="350" height="500" alt="capa do livro DevOps na prática: Entrega de software confiável e automatizada" src="https://github.com/user-attachments/assets/a94cdc81-4d18-48f3-bd58-05e2229b9f7f" />
 
 
 Começamos esta jornada usando como guia e inspiração o livro **"DevOps na prática: Entrega de software confiável e automatizada"**, de Danilo Sato.
