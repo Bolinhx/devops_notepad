@@ -1,0 +1,17 @@
+# Git-related files
+.git/
+.gitignore
+# IDE/Editor files
+.vscode/
+# Python bytecode and virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Build artifacts
+*.egg-info/
+build/
+dist/
+# Temporary or large data files
+tmp/
+data/
